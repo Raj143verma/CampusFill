@@ -2,46 +2,41 @@
 
 > Fill college placement forms & Google Forms in seconds — **100% locally stored on your device**, with optional AI fallback for unique HR/custom questions.
 
-👉 **[Download Latest Extension ZIP (For Chrome & Edge)](https://github.com/Raj143verma/CampusFill/releases/latest)**
-
-*(No coding, Node.js, or terminal needed! Just download, unzip, and load into Chrome or Edge in 2 minutes.)*
+✅ **Pre-built & ready to use (`dist/` included)!** No coding, no Node.js, and **no compilation needed**.
 
 ---
 
-## Quick Install Guide (Step-by-Step)
+## Quick Install Guide (2 Minutes, Zero Compile)
 
-### Step 1: Download & Unzip (Important!)
+You can download CampusFill in **either of these two easy ways** (both are already compiled and ready):
 
-1. Open the **[Releases page](https://github.com/Raj143verma/CampusFill/releases/latest)** on GitHub.
-2. Under **Assets**, click **`CampusFill-extension.zip`** to download it.
-3. **Right-click** the downloaded `.zip` file → click **Extract All...** (Windows) / double-click to unzip (Mac).
-4. Keep the extracted folder somewhere safe (for example, inside `Documents\CampusFill`) — **do not delete this folder** after installing, because Chrome/Edge reads the extension from here.
+### Method A — From Green `<> Code` Button *(Easiest if you're on this page)*
+1. Click the green **`<> Code`** button at the top of this page → click **Download ZIP**.
+2. Go to your **Downloads** folder, **right-click `CampusFill-main.zip`** → click **Extract All... → Extract**.
+3. Open Chrome (`chrome://extensions`) or Edge (`edge://extensions`).
+4. Turn **ON** **Developer mode**.
+5. Click **Load unpacked** → open the extracted `CampusFill-main` folder → **select the `dist` folder** (`CampusFill-main\dist`).
+   *(Tip: Check inside `dist` — you will directly see `manifest.json` there!)*
 
-> **Important:** Open the extracted folder once to verify you see files like `manifest.json`, `popup.html`, and `options.html` directly inside it.
+### Method B — From Releases *(Smallest Direct ZIP)*
+1. Download **`CampusFill-extension.zip`** from **[Releases](https://github.com/Raj143verma/CampusFill/releases/latest)**.
+2. **Right-click** the ZIP → click **Extract All... → Extract**.
+3. Open `chrome://extensions` (Chrome) or `edge://extensions` (Edge) → turn **ON** **Developer mode**.
+4. Click **Load unpacked** → select the extracted **`CampusFill-extension`** folder (containing `manifest.json`).
+
+> **Important:** Do **not** delete the extracted folder after installing, because Chrome/Edge loads the extension from that folder.
 
 ---
 
-### Step 2: Install in Chrome or Microsoft Edge
-
-#### In Google Chrome
-1. Open a new tab, type `chrome://extensions` in the address bar, and press **Enter**.
-2. Turn **ON** the **Developer mode** switch (top-right corner).
-3. Click **Load unpacked** (top-left).
-4. Select the **extracted `CampusFill-extension` folder** (the folder containing `manifest.json`).
-5. Click the **Puzzle (Extensions) icon** in Chrome's top toolbar and **Pin** **CampusFill** so it's always easy to reach.
-
-#### In Microsoft Edge
-1. Open a new tab, type `edge://extensions` in the address bar, and press **Enter**.
-2. Turn **ON** the **Developer mode** toggle (left sidebar).
-3. Click **Load unpacked** near the top.
-4. Select the **extracted `CampusFill-extension` folder** (the folder containing `manifest.json`).
-5. Click the **Extensions (Puzzle) icon** on Edge's toolbar and click the **Eye / Show in toolbar** icon next to **CampusFill**.
+### Pin CampusFill in Toolbar
+- **Google Chrome:** Click the **Puzzle (Extensions) icon** in top-right → click the **Pin** icon next to **CampusFill**.
+- **Microsoft Edge:** Click the **Extensions icon** in top-right → click the **Eye / Show in toolbar** icon next to **CampusFill**.
 
 ---
 
 ### Step 3: Save Your Profile (One-Time Setup)
 
-1. Click the **CampusFill** icon in your browser toolbar → click **Profile Manager**.
+1. Click the **CampusFill** icon in your toolbar → click **Profile Manager**.
 2. Fill in your details section by section:
    - **Personal Details:** Full Name, DOB, Gender, Nationality, Email (Personal + College), Phone, WhatsApp, Aadhaar (optional), LinkedIn/GitHub/Portfolio/LeetCode/HackerRank/CodeChef links.
    - **Addresses:** Current Address & Permanent Address (or tick *"Same as Current Address"*).
@@ -79,27 +74,21 @@ Want CampusFill to handle tricky dropdown wording or open-ended questions like *
 
 ---
 
-## How to Update CampusFill Later
-
-1. Download the new **`CampusFill-extension.zip`** from **[Releases](https://github.com/Raj143verma/CampusFill/releases/latest)** and extract it into the same folder (replacing old files).
-2. Open `chrome://extensions` (or `edge://extensions`) and click the **Reload (`↻`)** icon on CampusFill.
-3. Your saved profile and resume stay safe!
-
----
-
 ## Troubleshooting
 
-- **"Manifest file is missing or unreadable" when loading:** You likely tried loading the `.zip` file directly or an outer folder. Unzip first and select the folder that directly contains `manifest.json`.
-- **0 fields detected on an open tab:** Refresh the form page (`Ctrl + R`) once after reloading/installing the extension.
+- **"Manifest file is missing or unreadable":**
+  - If you used **Method A (`Code → Download ZIP`)**, remember to select the **`dist`** folder inside `CampusFill-main` (not the outer `CampusFill-main` folder).
+  - If you used **Method B (`CampusFill-extension.zip`)**, unzip first and select the folder that directly contains `manifest.json`.
+- **0 fields detected on an open tab:** Refresh the form page (`Ctrl + R`) once after installing/reloading the extension.
 - **Opening a saved `.html` file from your PC (`file://`):** Go to Extensions → CampusFill **Details** → turn ON **Allow access to file URLs**.
 - **Want to disable the automatic corner popup?** Go to **Profile Manager → Preferences & Backup** and uncheck *"Automatically show the floating CampusFill popup card"*.
 
 ---
 
 <details>
-<summary><strong>For Developers: Build from Source</strong></summary>
+<summary><strong>For Developers: Rebuild from Source (Optional)</strong></summary>
 
-Requirements: Node.js 18+
+`dist/` is already pre-built in this repository, so rebuilding is only needed if you modify code under `src/`:
 
 ```bash
 git clone https://github.com/Raj143verma/CampusFill.git
@@ -108,7 +97,5 @@ npm install
 npm test
 npm run build
 ```
-
-Then load the generated `dist/` folder via **Load unpacked** in `chrome://extensions` or `edge://extensions`.
 
 </details>
